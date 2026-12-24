@@ -8,3 +8,7 @@ app.get("/user", (req, res) => {
         res.status(200).send(result)
     })
 })
+
+if (a==1){
+    return 1
+}
